@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body {
+  background: #f5f3ed;
+  color: #191919;
+}
+
+.skip-link {
+  position: fixed;
+  inset: 0.5rem auto auto 0.5rem;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  transform: translateY(-150%);
+  border-radius: 0.5rem;
+  background: #191919;
+  color: white;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+:where(a, button, input, select):focus-visible {
+  outline: 2px solid #48721e;
+  outline-offset: 2px;
+}
